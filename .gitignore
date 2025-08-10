@@ -1,0 +1,47 @@
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Binaries
+/d2m
+/d2m-linux
+/bin/
+/build/
+/dist/
+
+# Coverage
+coverage/
+*.cover
+*.coverprofile
+coverage.out
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Editors/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.history/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Node (if present)
+node_modules/
+
+# Misc
+Thumbs.db
